@@ -7,4 +7,4 @@ You should also get a good text editor or IDE for Javascript. I use Atom, but yo
 
 
 
-Next: Creating your first Varley game
+Next: [Creating your first Varley game](https://github.com/n42k/varley/wiki/Creating-your-first-Varley-game)
