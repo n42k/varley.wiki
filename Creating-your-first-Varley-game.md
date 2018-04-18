@@ -63,6 +63,6 @@ In our case, we want to redraw the scene, so we loop through each row of our wor
 
 If you run `node server.js` now, and go to http://localhost:8080, you should be able to see a green scene, with a red square in the top left corner!
 
-Previous: Setting up Varley
+Previous: [Setting up Varley](https://github.com/n42k/varley/wiki/Setting-up-Varley)
 
 Next: Spritesheets and Animations
