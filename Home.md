@@ -6,7 +6,8 @@ There are many topics you can explore. If you're starting off, you should read t
 * [Hello Varley](https://github.com/n42k/varley/wiki/Hello-Varley)
 * [Movement](https://github.com/n42k/varley/wiki/Movement)
 
-Then, there are some advanced topics, which you can read in any order:
+Then, there are some advanced topics, which you can read in almost any order:
+* Tilesets
 * Character movement, spritesheets and animations
 * [Matchmaking](https://github.com/n42k/varley/wiki/Matchmaking)
 * [Chat module](https://github.com/n42k/varley/wiki/Chat-module)
