@@ -47,6 +47,6 @@ You can leave `shared.js` empty, as it will not be used for now.
 
 If you run `node server.js` now, and go to http://localhost:8080, you should be able to see a green scene, with a red square in the top left corner!
 
-Previous: [Setting up Varley](https://github.com/n42k/varley/wiki/Setting-up-Varley)
+Previous: [Setting up the environment](https://github.com/n42k/varley/wiki/Setting-up-the-environment)
 
 Next: Movement
