@@ -4,4 +4,5 @@
   * [Hello Varley](https://github.com/n42k/varley/wiki/Hello-Varley)
   * [Movement](https://github.com/n42k/varley/wiki/Movement)
 * Advanced topics:
+  * [Matchmaking](https://github.com/n42k/varley/wiki/Matchmaking)
   * [Chat module](https://github.com/n42k/varley/wiki/Chat-module)
