@@ -48,4 +48,4 @@ If you run `node server.js` now, and go to http://localhost:8080, you should be 
 
 Previous: [Setting up the environment](https://github.com/n42k/varley/wiki/Setting-up-the-environment)
 
-Next: Movement
+Next: [Movement](https://github.com/n42k/varley/wiki/Movement)
