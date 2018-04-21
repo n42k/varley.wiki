@@ -24,4 +24,23 @@ Now try restarting the Varley server by pressing Ctrl+C in the terminal window a
 
 You can now go to [http://localhost:8080](http://localhost:8080) in 2 tabs and see 2 independent players, which you can move in their respective tab!
 
+## Holding multiple keys
+
+The previous example only allows you to move in a single direction at once, not permitting diagonal movement, and relies on the keyboard repeat function of your computer to work. To surpass these issues, you have the `player.keys` object available.
+
+Try replacing the previous handler with the one below, so that we check every tick which keys are pressed, and move the player accordingly.
+
+```
+varley.on('playertick', player => {
+  if(player.keys.LEFT) player.x--
+  if(player.keys.UP) player.y--
+  if(player.keys.RIGHT) player.x++
+  if(player.keys.DOWN) player.y++
+})
+```
+
+You can use this method for handling events that should happen continuously such as players moving, while the previous method should be used for detecting when a specific key is pressed to handle discrete events, such as swinging a sword.
+
+Note that there's also a `varley.on('release', (player, key) => { ... })` handler, which fires when a key is released.
+
 Previous: [Hello Varley](https://github.com/n42k/varley/wiki/Hello-Varley)
