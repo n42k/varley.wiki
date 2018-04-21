@@ -5,5 +5,6 @@
   * [Movement](https://github.com/n42k/varley/wiki/Movement)
   * [Public Object](https://github.com/n42k/varley/wiki/Public-object)
 * Advanced topics:
+  * [Tilesets, spritesheets](https://github.com/n42k/varley/wiki/Tilesets,-spritesheets)
   * [Matchmaking](https://github.com/n42k/varley/wiki/Matchmaking)
   * [Chat module](https://github.com/n42k/varley/wiki/Chat-module)
