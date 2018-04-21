@@ -5,6 +5,6 @@ Before continuing with the following steps, confirm that you have Node.js and np
 
 You should also get a good text editor or IDE for Javascript. I use Atom, but you're free to use any you like!
 
-
+The next few tutorials assume some knowledge of Javascript.
 
 Next: [Hello Varley](https://github.com/n42k/varley/wiki/Hello-Varley)
