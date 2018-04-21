@@ -8,7 +8,7 @@ There are many topics you can explore. If you're starting off, you should read t
 * [Public object](https://github.com/n42k/varley/wiki/Public-object)
 
 Then, there are some advanced topics, which you can read in almost any order:
-* Tilesets
+* [Tilesets, spritesheets](https://github.com/n42k/varley/wiki/Tilesets,-spritesheets)
 * Character movement, spritesheets and animations
 * Linking character movement to tilesets
 * [Matchmaking](https://github.com/n42k/varley/wiki/Matchmaking)
