@@ -32,7 +32,7 @@ const CANVAS_BG = 'green'
 
 function update() {
   for(let player of players)
-    drawRect(player.x * 32, player.y * 32, 32, 32, 'red')
+    drawRect(player.x, player.y, 32, 32, 'red')
 }
 ```
 
