@@ -5,4 +5,8 @@ There are many topics you can explore. If you're starting off, you should read t
 * [Setting up the environment](https://github.com/n42k/varley/wiki/Setting-up-the-environment)
 * [Hello Varley](https://github.com/n42k/varley/wiki/Hello-Varley)
 * [Movement](https://github.com/n42k/varley/wiki/Movement)
-* Spritesheets and Animations
+
+Then, there are some advanced topics you can read in any order:
+* Character movement, spritesheets and animations
+* Matchmaking
+* Chat module
