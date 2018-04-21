@@ -44,4 +44,5 @@ You can use this method for handling events that should happen continuously such
 Note that there's also a `varley.on('release', (player, key) => { ... })` handler, which fires when a key is released.
 
 Previous: [Hello Varley](https://github.com/n42k/varley/wiki/Hello-Varley)
+
 Next: [Public Object](https://github.com/n42k/varley/wiki/Public-object)
