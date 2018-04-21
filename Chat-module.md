@@ -1,0 +1,1 @@
+To enable the chat module, simply place `varley.module('chat')` right after the first line, and you're done, your game now has a chat! To use it, simply press enter while in your game, type your message, then press enter to send it.
