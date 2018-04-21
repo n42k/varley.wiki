@@ -1,4 +1,3 @@
-## Hello Varley
 Let's create a simple Varley demonstration! First, you must setup the engine. To do this, simply create a new directory, `mkdir hellovarley`, go inside of it with `cd hellovarley`, then run `npm init -f` and `npm install varley`. This will create your project and install the Varley engine into it.
 
 Afterwards, create 3 files: `server.js`, `client.js` and `shared.js`. The first 2 files handle the server and the client, respectively, while the 3rd one is shared between them (as if it were copy pasted into both at the very beginning). This allows sharing constants and code with the server and client.
