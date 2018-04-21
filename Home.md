@@ -4,4 +4,5 @@ There are many topics you can explore. If you're starting off, you should read t
 
 * [Setting up the environment](https://github.com/n42k/varley/wiki/Setting-up-the-environment)
 * [Hello Varley](https://github.com/n42k/varley/wiki/Hello-Varley)
+* [Movement](https://github.com/n42k/varley/wiki/Movement)
 * Spritesheets and Animations
