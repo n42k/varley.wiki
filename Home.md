@@ -13,3 +13,4 @@ Then, there are some advanced topics, which you can read in almost any order:
 * Linking character movement to tilesets
 * [Matchmaking](https://github.com/n42k/varley/wiki/Matchmaking)
 * [Chat module](https://github.com/n42k/varley/wiki/Chat-module)
+* [Sounds](https://github.com/n42k/varley/wiki/Sounds)
