@@ -8,3 +8,4 @@
   * [Tilesets, spritesheets](https://github.com/n42k/varley/wiki/Tilesets,-spritesheets)
   * [Matchmaking](https://github.com/n42k/varley/wiki/Matchmaking)
   * [Chat module](https://github.com/n42k/varley/wiki/Chat-module)
+  * [Sounds](https://github.com/n42k/varley/wiki/Sounds)
