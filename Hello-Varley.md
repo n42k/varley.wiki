@@ -24,7 +24,7 @@ Then, we fill in the `...`, by initializing the player's x and y position.
 
 At the end of the file, we tell Varley to start with `varley.run()`
 
-Then, we have to draw the current position of every player:
+Then, in `client.js`, we have to draw the current position of every player:
 ```
 const SIZE = [1000, 700]
 const PAGE_BG = '#FFFFFF'
