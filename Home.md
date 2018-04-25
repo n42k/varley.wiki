@@ -9,7 +9,7 @@ There are many topics you can explore. If you're starting off, you should read t
 
 Then, there are some advanced topics, which you can read in almost any order:
 * [Tilesets, spritesheets](https://github.com/n42k/varley/wiki/Tilesets,-spritesheets)
-* Character movement, animations
+* [Character movement, animations](https://github.com/n42k/varley/wiki/Character-movement,-animations)
 * Linking character movement to tilesets
 * [Matchmaking](https://github.com/n42k/varley/wiki/Matchmaking)
 * [Chat module](https://github.com/n42k/varley/wiki/Chat-module)
