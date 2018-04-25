@@ -21,7 +21,7 @@ The `Interactible` part tells Varley which spritesheet to use for the player, al
 Additionally, to render it, use, in `client.js`:
 ```
 function update() {
-  players.forEach(player => farmer.draw(player.frame, player.x, player.y))
+  players.forEach(player => spritesheet.draw(player.frame, player.x, player.y))
 }
 ```
 
